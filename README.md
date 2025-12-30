@@ -3,6 +3,7 @@
 [![Run on RapidAPI](https://img.shields.io/badge/Run%20on-RapidAPI-blue?style=for-the-badge&logo=rapid)](https://rapidapi.com/junioroliveira944/api/qr-code-generator-pro6)
 [![Python](https://img.shields.io/badge/Python-3.8+-yellow?style=for-the-badge&logo=python)](https://www.python.org/)
 
+**The official SDK and example collection for the QR Code Generator Pro API. Learn how to programmatically generate high-resolution, designer-quality QR codes with embedded logos, custom color palettes, and modern dot styles (rounded, gapped, circle).**
 **The ultimate API for generating branded, high-resolution QR Codes with custom logos, styles, and colors.**
 
 Stop using boring black-and-white QR codes. Elevate your brand with codes that fit your visual identity.
